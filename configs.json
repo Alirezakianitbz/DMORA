@@ -1,0 +1,22 @@
+
+{
+  "NUM_SPS": 4,
+  "BS_PER_SP": 4,
+  "SERVICES_PER_BS": 4,
+  "Wsub": 180000.0,
+  "BS_BW": 20000000.0,
+  "Pt_dbm": 43.0,
+  "Noise_dbm": -101.0,
+  "PL_const": 128.1,
+  "PL_coeff": 37.6,
+  "AREA_SIDE": 1000.0,
+  "coverage_radius": 500.0,
+  "T_slots": 10,
+  "arrival_lambda": 40,
+  "wu_min": 2000000.0,
+  "wu_max": 6000000.0,
+  "SP_UNIT_PRICE": [1.0,1.1,1.2,1.3],
+  "alpha": 0.5,
+  "beta": 0.3,
+  "gamma": 0.2
+}
